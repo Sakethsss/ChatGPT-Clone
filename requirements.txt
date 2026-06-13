@@ -1,0 +1,8 @@
+streamlit
+streamlit-chat
+huggingface-hub
+requests
+google-generativeai
+openai
+python-dotenv
+Pillow
